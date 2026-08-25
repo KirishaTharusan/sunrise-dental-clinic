@@ -5,8 +5,6 @@ A full-stack Java coursework project for **CIS6003 Advanced Programming**
 three-tier appointment and billing system with a Spring Boot REST API, a
 MySQL database (via XAMPP), and a static HTML/CSS/JS client.
 
-**Student:** Kirisha – JF/BSCSD/19/33 – BSc SE (Top-Up)
-
 ## Project layout
 
 ```
